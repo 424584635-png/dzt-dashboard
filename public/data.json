@@ -1,10 +1,10 @@
 {
   "meta": {
     "date": "2026-12-14",
-    "now": "2026-12-14 06:40",
+    "now": "2026-12-14 06:45",
     "activePeriod": "早餐1",
     "source": "scrape",
-    "generatedAt": "2026-12-14 06:40"
+    "generatedAt": "2026-12-14 06:45"
   },
   "riders": [
     {
@@ -486,21 +486,21 @@
         },
         {
           "name": "早餐1",
-          "onlineMin": 40,
+          "onlineMin": 45,
           "orders": 1,
           "maxOrders": 13,
-          "delivery": 1,
+          "delivery": 3,
           "ended": false
         }
       ],
       "onlineStatus": "在线",
-      "dayOnlineMin": 399,
+      "dayOnlineMin": 404,
       "onlineH": 6.7,
       "orders": 21,
       "periodOrders": 1,
       "orderTarget": 20,
       "sprintTarget": 0,
-      "deliveryOrders": 1
+      "deliveryOrders": 3
     },
     {
       "ydl": "优选",
@@ -1168,7 +1168,7 @@
           "name": "午高峰",
           "onlineMin": 0,
           "orders": null,
-          "maxOrders": 1,
+          "maxOrders": 13,
           "delivery": 0,
           "ended": false
         },
@@ -1176,7 +1176,7 @@
           "name": "下午茶1",
           "onlineMin": 0,
           "orders": null,
-          "maxOrders": 1,
+          "maxOrders": 13,
           "delivery": 0,
           "ended": false
         },
@@ -1184,7 +1184,7 @@
           "name": "晚高峰",
           "onlineMin": 0,
           "orders": null,
-          "maxOrders": 1,
+          "maxOrders": 13,
           "delivery": 0,
           "ended": false
         },
@@ -1192,7 +1192,7 @@
           "name": "夜宵1",
           "onlineMin": 0,
           "orders": null,
-          "maxOrders": 1,
+          "maxOrders": 13,
           "delivery": 0,
           "ended": false
         }
@@ -1312,7 +1312,7 @@
         }
       ],
       "onlineStatus": "在线",
-      "dayOnlineMin": 400,
+      "dayOnlineMin": 405,
       "onlineH": 6.7,
       "orders": 17,
       "periodOrders": 0,
@@ -1470,6 +1470,63 @@
       "onlineH": 3.7,
       "orders": 13,
       "periodOrders": 0,
+      "orderTarget": 20,
+      "sprintTarget": 0,
+      "deliveryOrders": 0
+    },
+    {
+      "ydl": "优选",
+      "xiaodui": "思茅优选三队",
+      "name": "鲍家伟",
+      "id": "1069055452",
+      "phone": "16608790737",
+      "isCaptain": "否",
+      "isNew": "否",
+      "schedule": [
+        "凌晨1",
+        "凌晨2",
+        "凌晨3",
+        "夜宵2"
+      ],
+      "periods": [
+        {
+          "name": "凌晨1",
+          "onlineMin": 119,
+          "orders": 4,
+          "maxOrders": 15,
+          "delivery": 0,
+          "ended": true
+        },
+        {
+          "name": "凌晨2",
+          "onlineMin": 120,
+          "orders": 4,
+          "maxOrders": 15,
+          "delivery": 0,
+          "ended": true
+        },
+        {
+          "name": "凌晨3",
+          "onlineMin": 120,
+          "orders": 5,
+          "maxOrders": 15,
+          "delivery": 0,
+          "ended": true
+        },
+        {
+          "name": "夜宵2",
+          "onlineMin": 0,
+          "orders": null,
+          "maxOrders": 15,
+          "delivery": 0,
+          "ended": false
+        }
+      ],
+      "onlineStatus": "离线",
+      "dayOnlineMin": 400,
+      "onlineH": 6.7,
+      "orders": 15,
+      "periodOrders": 2,
       "orderTarget": 20,
       "sprintTarget": 0,
       "deliveryOrders": 0
@@ -1667,7 +1724,7 @@
         },
         {
           "name": "早餐1",
-          "onlineMin": 40,
+          "onlineMin": 45,
           "orders": 2,
           "maxOrders": 9,
           "delivery": 1,
@@ -1675,7 +1732,7 @@
         }
       ],
       "onlineStatus": "在线",
-      "dayOnlineMin": 400,
+      "dayOnlineMin": 405,
       "onlineH": 6.7,
       "orders": 23,
       "periodOrders": 2,
@@ -1732,70 +1789,13 @@
         }
       ],
       "onlineStatus": "在线",
-      "dayOnlineMin": 400,
+      "dayOnlineMin": 405,
       "onlineH": 6.7,
-      "orders": 20,
-      "periodOrders": 2,
+      "orders": 21,
+      "periodOrders": 3,
       "orderTarget": 20,
       "sprintTarget": 0,
-      "deliveryOrders": 1
-    },
-    {
-      "ydl": "优选",
-      "xiaodui": "思茅优选三队",
-      "name": "鲍家伟",
-      "id": "1069055452",
-      "phone": "16608790737",
-      "isCaptain": "否",
-      "isNew": "否",
-      "schedule": [
-        "凌晨1",
-        "凌晨2",
-        "凌晨3",
-        "夜宵2"
-      ],
-      "periods": [
-        {
-          "name": "凌晨1",
-          "onlineMin": 119,
-          "orders": 4,
-          "maxOrders": 15,
-          "delivery": 0,
-          "ended": true
-        },
-        {
-          "name": "凌晨2",
-          "onlineMin": 120,
-          "orders": 4,
-          "maxOrders": 15,
-          "delivery": 0,
-          "ended": true
-        },
-        {
-          "name": "凌晨3",
-          "onlineMin": 120,
-          "orders": 5,
-          "maxOrders": 15,
-          "delivery": 0,
-          "ended": true
-        },
-        {
-          "name": "夜宵2",
-          "onlineMin": 0,
-          "orders": null,
-          "maxOrders": 15,
-          "delivery": 0,
-          "ended": false
-        }
-      ],
-      "onlineStatus": "在线",
-      "dayOnlineMin": 399,
-      "onlineH": 6.7,
-      "orders": 14,
-      "periodOrders": 1,
-      "orderTarget": 20,
-      "sprintTarget": 0,
-      "deliveryOrders": 1
+      "deliveryOrders": 0
     },
     {
       "ydl": "蜂跑",
@@ -280149,10 +280149,10 @@
     "2026-12-14": {
       "meta": {
         "date": "2026-12-14",
-        "now": "2026-12-14 06:40",
+        "now": "2026-12-14 06:45",
         "activePeriod": "早餐1",
         "source": "scrape",
-        "generatedAt": "2026-12-14 06:40"
+        "generatedAt": "2026-12-14 06:45"
       },
       "riders": [
         {
@@ -280634,21 +280634,21 @@
             },
             {
               "name": "早餐1",
-              "onlineMin": 40,
+              "onlineMin": 45,
               "orders": 1,
               "maxOrders": 13,
-              "delivery": 1,
+              "delivery": 3,
               "ended": false
             }
           ],
           "onlineStatus": "在线",
-          "dayOnlineMin": 399,
+          "dayOnlineMin": 404,
           "onlineH": 6.7,
           "orders": 21,
           "periodOrders": 1,
           "orderTarget": 20,
           "sprintTarget": 0,
-          "deliveryOrders": 1
+          "deliveryOrders": 3
         },
         {
           "ydl": "优选",
@@ -281316,7 +281316,7 @@
               "name": "午高峰",
               "onlineMin": 0,
               "orders": null,
-              "maxOrders": 1,
+              "maxOrders": 13,
               "delivery": 0,
               "ended": false
             },
@@ -281324,7 +281324,7 @@
               "name": "下午茶1",
               "onlineMin": 0,
               "orders": null,
-              "maxOrders": 1,
+              "maxOrders": 13,
               "delivery": 0,
               "ended": false
             },
@@ -281332,7 +281332,7 @@
               "name": "晚高峰",
               "onlineMin": 0,
               "orders": null,
-              "maxOrders": 1,
+              "maxOrders": 13,
               "delivery": 0,
               "ended": false
             },
@@ -281340,7 +281340,7 @@
               "name": "夜宵1",
               "onlineMin": 0,
               "orders": null,
-              "maxOrders": 1,
+              "maxOrders": 13,
               "delivery": 0,
               "ended": false
             }
@@ -281460,7 +281460,7 @@
             }
           ],
           "onlineStatus": "在线",
-          "dayOnlineMin": 400,
+          "dayOnlineMin": 405,
           "onlineH": 6.7,
           "orders": 17,
           "periodOrders": 0,
@@ -281618,6 +281618,63 @@
           "onlineH": 3.7,
           "orders": 13,
           "periodOrders": 0,
+          "orderTarget": 20,
+          "sprintTarget": 0,
+          "deliveryOrders": 0
+        },
+        {
+          "ydl": "优选",
+          "xiaodui": "思茅优选三队",
+          "name": "鲍家伟",
+          "id": "1069055452",
+          "phone": "16608790737",
+          "isCaptain": "否",
+          "isNew": "否",
+          "schedule": [
+            "凌晨1",
+            "凌晨2",
+            "凌晨3",
+            "夜宵2"
+          ],
+          "periods": [
+            {
+              "name": "凌晨1",
+              "onlineMin": 119,
+              "orders": null,
+              "maxOrders": 15,
+              "delivery": 0,
+              "ended": true
+            },
+            {
+              "name": "凌晨2",
+              "onlineMin": 120,
+              "orders": null,
+              "maxOrders": 15,
+              "delivery": 0,
+              "ended": true
+            },
+            {
+              "name": "凌晨3",
+              "onlineMin": 120,
+              "orders": null,
+              "maxOrders": 15,
+              "delivery": 0,
+              "ended": true
+            },
+            {
+              "name": "夜宵2",
+              "onlineMin": 0,
+              "orders": null,
+              "maxOrders": 15,
+              "delivery": 0,
+              "ended": false
+            }
+          ],
+          "onlineStatus": "离线",
+          "dayOnlineMin": 400,
+          "onlineH": 6.7,
+          "orders": 15,
+          "periodOrders": 2,
           "orderTarget": 20,
           "sprintTarget": 0,
           "deliveryOrders": 0
@@ -281815,7 +281872,7 @@
             },
             {
               "name": "早餐1",
-              "onlineMin": 40,
+              "onlineMin": 45,
               "orders": 2,
               "maxOrders": 9,
               "delivery": 1,
@@ -281823,7 +281880,7 @@
             }
           ],
           "onlineStatus": "在线",
-          "dayOnlineMin": 400,
+          "dayOnlineMin": 405,
           "onlineH": 6.7,
           "orders": 23,
           "periodOrders": 2,
@@ -281880,70 +281937,13 @@
             }
           ],
           "onlineStatus": "在线",
-          "dayOnlineMin": 400,
+          "dayOnlineMin": 405,
           "onlineH": 6.7,
-          "orders": 20,
-          "periodOrders": 2,
+          "orders": 21,
+          "periodOrders": 3,
           "orderTarget": 20,
           "sprintTarget": 0,
-          "deliveryOrders": 1
-        },
-        {
-          "ydl": "优选",
-          "xiaodui": "思茅优选三队",
-          "name": "鲍家伟",
-          "id": "1069055452",
-          "phone": "16608790737",
-          "isCaptain": "否",
-          "isNew": "否",
-          "schedule": [
-            "凌晨1",
-            "凌晨2",
-            "凌晨3",
-            "夜宵2"
-          ],
-          "periods": [
-            {
-              "name": "凌晨1",
-              "onlineMin": 119,
-              "orders": null,
-              "maxOrders": 15,
-              "delivery": 0,
-              "ended": true
-            },
-            {
-              "name": "凌晨2",
-              "onlineMin": 120,
-              "orders": null,
-              "maxOrders": 15,
-              "delivery": 0,
-              "ended": true
-            },
-            {
-              "name": "凌晨3",
-              "onlineMin": 120,
-              "orders": null,
-              "maxOrders": 15,
-              "delivery": 0,
-              "ended": true
-            },
-            {
-              "name": "夜宵2",
-              "onlineMin": 0,
-              "orders": null,
-              "maxOrders": 15,
-              "delivery": 0,
-              "ended": false
-            }
-          ],
-          "onlineStatus": "在线",
-          "dayOnlineMin": 399,
-          "onlineH": 6.7,
-          "orders": 14,
-          "periodOrders": 1,
-          "orderTarget": 20,
-          "sprintTarget": 0,
-          "deliveryOrders": 1
+          "deliveryOrders": 0
         },
         {
           "ydl": "蜂跑",
