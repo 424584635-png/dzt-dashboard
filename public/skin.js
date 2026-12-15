@@ -14,8 +14,8 @@
     // 导航高亮：按当前文件名匹配
     var navActive=function(){
       var f=(location.pathname.split('/').pop()||'index.html').toLowerCase();
-      var key = f.indexOf('id1')>=0?'id1' : f.indexOf('id2')>=0?'id2' : f.indexOf('history')>=0?'hist':'home';
-      var map={id1:'id1.html',id2:'id2.html',home:'index.html',hist:'history.html'};
+      var key = f.indexOf('id1')>=0?'id1' : f.indexOf('id2')>=0?'id2' : 'home';
+      var map={id1:'id1.html',id2:'id2.html',home:'index.html'};
       var items=document.querySelectorAll('.rnav .rnav-i');
       for(var i=0;i<items.length;i++){
         var it=items[i];
