@@ -97,12 +97,15 @@ td:nth-child(n+6){font-variant-numeric:tabular-nums}
 #rt th,#rt td{white-space:nowrap}
 #rt thead th{position:sticky;top:0;background:#fafafa;z-index:2}
 
-/* 全天骑手明细表：放进横向滚动容器，避免 min-width:860px 溢出 .section、与上方汇总卡片不对齐 */
-.dzt-daytable{width:100%;max-width:100%;overflow:hidden}
-.dzt-daytable.dayx{overflow-x:auto}
-.dzt-daytable.dayx table{min-width:860px;margin-top:8px}
-.dzt-daytable.dayx table th,.dzt-daytable.dayx table td{white-space:nowrap}
-.dzt-daytable.dayx table .pst{white-space:normal}
+/* 全天骑手明细表：横向滚动容器，避免 min-width:860px 溢出 .section、与上方汇总卡片不对齐 */
+.dzt-daytable{width:100%;max-width:100%}
+.dzt-daytable .dzt-xscroll.dayx{overflow-x:auto;overflow-y:visible;-webkit-overflow-scrolling:touch;padding-bottom:6px}
+.dzt-daytable .dzt-xscroll.dayx table{min-width:860px;margin-top:8px}
+.dzt-daytable .dzt-xscroll.dayx table th,.dzt-daytable .dzt-xscroll.dayx table td{white-space:nowrap}
+.dzt-daytable .dzt-xscroll.dayx table .pst{white-space:normal}
+.dzt-daytable .dzt-xscroll.dayx::-webkit-scrollbar{height:8px}
+.dzt-daytable .dzt-xscroll.dayx::-webkit-scrollbar-thumb{background:#d9d9d9;border-radius:8px}
+.dzt-daytable .dzt-xscroll.dayx::-webkit-scrollbar-track{background:#fafafa}
 
 /* 历史页 */
 .hist-wrap{padding:16px}
