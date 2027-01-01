@@ -1,10 +1,10 @@
 {
   "meta": {
     "date": "2027-01-02",
-    "now": "2027-01-02 03:55",
-    "activePeriod": "凌晨2",
+    "now": "2027-01-02 04:00",
+    "activePeriod": "凌晨3",
     "source": "scrape",
-    "generatedAt": "2027-01-02 03:55"
+    "generatedAt": "2027-01-02 04:00"
   },
   "riders": [
     {
@@ -230,6 +230,72 @@
       "dayOnlineMin": 26,
       "onlineH": 0.4,
       "orders": 0,
+      "periodOrders": 0,
+      "orderTarget": 20,
+      "sprintTarget": 0,
+      "deliveryOrders": 0
+    },
+    {
+      "ydl": "优选",
+      "xiaodui": "思茅优选一队",
+      "name": "朱健明",
+      "id": "1013523131",
+      "phone": "19716967014",
+      "isCaptain": "否",
+      "isNew": "否",
+      "schedule": [
+        "凌晨1",
+        "凌晨2",
+        "凌晨3",
+        "夜宵1",
+        "夜宵2"
+      ],
+      "periods": [
+        {
+          "name": "凌晨1",
+          "onlineMin": 119,
+          "orders": 8,
+          "maxOrders": 13,
+          "delivery": 0,
+          "ended": true
+        },
+        {
+          "name": "凌晨2",
+          "onlineMin": 118,
+          "orders": 7,
+          "maxOrders": 13,
+          "delivery": 0,
+          "ended": true
+        },
+        {
+          "name": "凌晨3",
+          "onlineMin": 0,
+          "orders": 0,
+          "maxOrders": 13,
+          "delivery": 0,
+          "ended": false
+        },
+        {
+          "name": "夜宵1",
+          "onlineMin": 0,
+          "orders": null,
+          "maxOrders": 13,
+          "delivery": 0,
+          "ended": false
+        },
+        {
+          "name": "夜宵2",
+          "onlineMin": 0,
+          "orders": null,
+          "maxOrders": 13,
+          "delivery": 0,
+          "ended": false
+        }
+      ],
+      "onlineStatus": "离线",
+      "dayOnlineMin": 238,
+      "onlineH": 4,
+      "orders": 15,
       "periodOrders": 0,
       "orderTarget": 20,
       "sprintTarget": 0,
@@ -815,72 +881,6 @@
     {
       "ydl": "优选",
       "xiaodui": "思茅优选一队",
-      "name": "朱健明",
-      "id": "1013523131",
-      "phone": "19716967014",
-      "isCaptain": "否",
-      "isNew": "否",
-      "schedule": [
-        "凌晨1",
-        "凌晨2",
-        "凌晨3",
-        "夜宵1",
-        "夜宵2"
-      ],
-      "periods": [
-        {
-          "name": "凌晨1",
-          "onlineMin": 119,
-          "orders": 8,
-          "maxOrders": 13,
-          "delivery": 0,
-          "ended": true
-        },
-        {
-          "name": "凌晨2",
-          "onlineMin": 115,
-          "orders": 6,
-          "maxOrders": 13,
-          "delivery": 1,
-          "ended": false
-        },
-        {
-          "name": "凌晨3",
-          "onlineMin": 0,
-          "orders": null,
-          "maxOrders": 13,
-          "delivery": 0,
-          "ended": false
-        },
-        {
-          "name": "夜宵1",
-          "onlineMin": 0,
-          "orders": null,
-          "maxOrders": 13,
-          "delivery": 0,
-          "ended": false
-        },
-        {
-          "name": "夜宵2",
-          "onlineMin": 0,
-          "orders": null,
-          "maxOrders": 13,
-          "delivery": 0,
-          "ended": false
-        }
-      ],
-      "onlineStatus": "在线",
-      "dayOnlineMin": 234,
-      "onlineH": 3.9,
-      "orders": 14,
-      "periodOrders": 6,
-      "orderTarget": 20,
-      "sprintTarget": 0,
-      "deliveryOrders": 1
-    },
-    {
-      "ydl": "优选",
-      "xiaodui": "思茅优选一队",
       "name": "鲁成鑫",
       "id": "1051320784",
       "phone": "18164645482",
@@ -904,18 +904,18 @@
         },
         {
           "name": "凌晨2",
-          "onlineMin": 115,
-          "orders": 6,
+          "onlineMin": 120,
+          "orders": 7,
           "maxOrders": 13,
-          "delivery": 2,
-          "ended": false
+          "delivery": 0,
+          "ended": true
         },
         {
           "name": "凌晨3",
           "onlineMin": 0,
-          "orders": null,
+          "orders": 0,
           "maxOrders": 13,
-          "delivery": 0,
+          "delivery": 1,
           "ended": false
         },
         {
@@ -936,13 +936,13 @@
         }
       ],
       "onlineStatus": "在线",
-      "dayOnlineMin": 227,
-      "onlineH": 3.8,
-      "orders": 14,
-      "periodOrders": 6,
+      "dayOnlineMin": 232,
+      "onlineH": 3.9,
+      "orders": 15,
+      "periodOrders": 0,
       "orderTarget": 20,
       "sprintTarget": 0,
-      "deliveryOrders": 2
+      "deliveryOrders": 1
     },
     {
       "ydl": "优选",
@@ -2003,16 +2003,16 @@
         },
         {
           "name": "凌晨2",
-          "onlineMin": 115,
-          "orders": 8,
+          "onlineMin": 120,
+          "orders": 10,
           "maxOrders": 11,
-          "delivery": 2,
-          "ended": false
+          "delivery": 0,
+          "ended": true
         },
         {
           "name": "凌晨3",
           "onlineMin": 0,
-          "orders": null,
+          "orders": 0,
           "maxOrders": 11,
           "delivery": 0,
           "ended": false
@@ -2035,13 +2035,13 @@
         }
       ],
       "onlineStatus": "在线",
-      "dayOnlineMin": 219,
-      "onlineH": 3.6,
-      "orders": 18,
-      "periodOrders": 8,
+      "dayOnlineMin": 224,
+      "onlineH": 3.7,
+      "orders": 20,
+      "periodOrders": 0,
       "orderTarget": 20,
       "sprintTarget": 0,
-      "deliveryOrders": 2
+      "deliveryOrders": 0
     },
     {
       "ydl": "优选",
@@ -2068,16 +2068,16 @@
         },
         {
           "name": "凌晨2",
-          "onlineMin": 115,
+          "onlineMin": 120,
           "orders": 6,
           "maxOrders": 11,
           "delivery": 0,
-          "ended": false
+          "ended": true
         },
         {
           "name": "凌晨3",
           "onlineMin": 0,
-          "orders": null,
+          "orders": 0,
           "maxOrders": 11,
           "delivery": 0,
           "ended": false
@@ -2092,10 +2092,10 @@
         }
       ],
       "onlineStatus": "在线",
-      "dayOnlineMin": 235,
-      "onlineH": 3.9,
+      "dayOnlineMin": 240,
+      "onlineH": 4,
       "orders": 15,
-      "periodOrders": 6,
+      "periodOrders": 0,
       "orderTarget": 20,
       "sprintTarget": 0,
       "deliveryOrders": 0
@@ -2949,18 +2949,18 @@
         },
         {
           "name": "凌晨2",
-          "onlineMin": 115,
+          "onlineMin": 120,
           "orders": 9,
           "maxOrders": 9,
-          "delivery": 2,
-          "ended": false
+          "delivery": 0,
+          "ended": true
         },
         {
           "name": "凌晨3",
           "onlineMin": 0,
-          "orders": null,
+          "orders": 0,
           "maxOrders": 9,
-          "delivery": 0,
+          "delivery": 2,
           "ended": false
         },
         {
@@ -2981,10 +2981,10 @@
         }
       ],
       "onlineStatus": "在线",
-      "dayOnlineMin": 223,
-      "onlineH": 3.7,
+      "dayOnlineMin": 228,
+      "onlineH": 3.8,
       "orders": 17,
-      "periodOrders": 9,
+      "periodOrders": 0,
       "orderTarget": 20,
       "sprintTarget": 0,
       "deliveryOrders": 2
@@ -3015,16 +3015,16 @@
         },
         {
           "name": "凌晨2",
-          "onlineMin": 115,
+          "onlineMin": 120,
           "orders": 7,
           "maxOrders": 15,
           "delivery": 0,
-          "ended": false
+          "ended": true
         },
         {
           "name": "凌晨3",
           "onlineMin": 0,
-          "orders": null,
+          "orders": 0,
           "maxOrders": 15,
           "delivery": 0,
           "ended": false
@@ -3047,10 +3047,10 @@
         }
       ],
       "onlineStatus": "在线",
-      "dayOnlineMin": 220,
+      "dayOnlineMin": 225,
       "onlineH": 3.7,
       "orders": 16,
-      "periodOrders": 7,
+      "periodOrders": 0,
       "orderTarget": 20,
       "sprintTarget": 0,
       "deliveryOrders": 0
@@ -3081,11 +3081,11 @@
         },
         {
           "name": "凌晨2",
-          "onlineMin": 115,
+          "onlineMin": 120,
           "orders": 5,
           "maxOrders": 15,
-          "delivery": 1,
-          "ended": false
+          "delivery": 0,
+          "ended": true
         },
         {
           "name": "晚高峰",
@@ -3113,10 +3113,10 @@
         }
       ],
       "onlineStatus": "在线",
-      "dayOnlineMin": 235,
-      "onlineH": 3.9,
+      "dayOnlineMin": 240,
+      "onlineH": 4,
       "orders": 15,
-      "periodOrders": 5,
+      "periodOrders": 0,
       "orderTarget": 20,
       "sprintTarget": 0,
       "deliveryOrders": 1
@@ -3147,16 +3147,16 @@
         },
         {
           "name": "凌晨2",
-          "onlineMin": 115,
+          "onlineMin": 120,
           "orders": 5,
           "maxOrders": 15,
           "delivery": 0,
-          "ended": false
+          "ended": true
         },
         {
           "name": "凌晨3",
           "onlineMin": 0,
-          "orders": null,
+          "orders": 0,
           "maxOrders": 15,
           "delivery": 0,
           "ended": false
@@ -3179,10 +3179,10 @@
         }
       ],
       "onlineStatus": "在线",
-      "dayOnlineMin": 235,
-      "onlineH": 3.9,
+      "dayOnlineMin": 240,
+      "onlineH": 4,
       "orders": 14,
-      "periodOrders": 5,
+      "periodOrders": 0,
       "orderTarget": 20,
       "sprintTarget": 0,
       "deliveryOrders": 0
@@ -9302,7 +9302,7 @@
       "dayOnlineMin": 122,
       "onlineH": 2,
       "orders": 19,
-      "periodOrders": 3,
+      "periodOrders": 0,
       "orderTarget": 20,
       "sprintTarget": 0,
       "deliveryOrders": 0
@@ -9469,7 +9469,7 @@
           "orders": 7,
           "maxOrders": 7,
           "delivery": 0,
-          "ended": false
+          "ended": true
         },
         {
           "name": "晚高峰",
@@ -9500,7 +9500,7 @@
       "dayOnlineMin": 211,
       "onlineH": 3.5,
       "orders": 18,
-      "periodOrders": 7,
+      "periodOrders": 0,
       "orderTarget": 20,
       "sprintTarget": 0,
       "deliveryOrders": 0
@@ -290244,10 +290244,10 @@
     "2027-01-02": {
       "meta": {
         "date": "2027-01-02",
-        "now": "2027-01-02 03:55",
-        "activePeriod": "凌晨2",
+        "now": "2027-01-02 04:00",
+        "activePeriod": "凌晨3",
         "source": "scrape",
-        "generatedAt": "2027-01-02 03:55"
+        "generatedAt": "2027-01-02 04:00"
       },
       "riders": [
         {
@@ -290473,6 +290473,72 @@
           "dayOnlineMin": 26,
           "onlineH": 0.4,
           "orders": 0,
+          "periodOrders": 0,
+          "orderTarget": 20,
+          "sprintTarget": 0,
+          "deliveryOrders": 0
+        },
+        {
+          "ydl": "优选",
+          "xiaodui": "思茅优选一队",
+          "name": "朱健明",
+          "id": "1013523131",
+          "phone": "19716967014",
+          "isCaptain": "否",
+          "isNew": "否",
+          "schedule": [
+            "凌晨1",
+            "凌晨2",
+            "凌晨3",
+            "夜宵1",
+            "夜宵2"
+          ],
+          "periods": [
+            {
+              "name": "凌晨1",
+              "onlineMin": 119,
+              "orders": null,
+              "maxOrders": 13,
+              "delivery": 0,
+              "ended": true
+            },
+            {
+              "name": "凌晨2",
+              "onlineMin": 118,
+              "orders": null,
+              "maxOrders": 13,
+              "delivery": 0,
+              "ended": true
+            },
+            {
+              "name": "凌晨3",
+              "onlineMin": 0,
+              "orders": 0,
+              "maxOrders": 13,
+              "delivery": 0,
+              "ended": false
+            },
+            {
+              "name": "夜宵1",
+              "onlineMin": 0,
+              "orders": null,
+              "maxOrders": 13,
+              "delivery": 0,
+              "ended": false
+            },
+            {
+              "name": "夜宵2",
+              "onlineMin": 0,
+              "orders": null,
+              "maxOrders": 13,
+              "delivery": 0,
+              "ended": false
+            }
+          ],
+          "onlineStatus": "离线",
+          "dayOnlineMin": 238,
+          "onlineH": 4,
+          "orders": 15,
           "periodOrders": 0,
           "orderTarget": 20,
           "sprintTarget": 0,
@@ -291058,72 +291124,6 @@
         {
           "ydl": "优选",
           "xiaodui": "思茅优选一队",
-          "name": "朱健明",
-          "id": "1013523131",
-          "phone": "19716967014",
-          "isCaptain": "否",
-          "isNew": "否",
-          "schedule": [
-            "凌晨1",
-            "凌晨2",
-            "凌晨3",
-            "夜宵1",
-            "夜宵2"
-          ],
-          "periods": [
-            {
-              "name": "凌晨1",
-              "onlineMin": 119,
-              "orders": null,
-              "maxOrders": 13,
-              "delivery": 0,
-              "ended": true
-            },
-            {
-              "name": "凌晨2",
-              "onlineMin": 115,
-              "orders": 6,
-              "maxOrders": 13,
-              "delivery": 1,
-              "ended": false
-            },
-            {
-              "name": "凌晨3",
-              "onlineMin": 0,
-              "orders": null,
-              "maxOrders": 13,
-              "delivery": 0,
-              "ended": false
-            },
-            {
-              "name": "夜宵1",
-              "onlineMin": 0,
-              "orders": null,
-              "maxOrders": 13,
-              "delivery": 0,
-              "ended": false
-            },
-            {
-              "name": "夜宵2",
-              "onlineMin": 0,
-              "orders": null,
-              "maxOrders": 13,
-              "delivery": 0,
-              "ended": false
-            }
-          ],
-          "onlineStatus": "在线",
-          "dayOnlineMin": 234,
-          "onlineH": 3.9,
-          "orders": 14,
-          "periodOrders": 6,
-          "orderTarget": 20,
-          "sprintTarget": 0,
-          "deliveryOrders": 1
-        },
-        {
-          "ydl": "优选",
-          "xiaodui": "思茅优选一队",
           "name": "鲁成鑫",
           "id": "1051320784",
           "phone": "18164645482",
@@ -291147,18 +291147,18 @@
             },
             {
               "name": "凌晨2",
-              "onlineMin": 115,
-              "orders": 6,
+              "onlineMin": 120,
+              "orders": null,
               "maxOrders": 13,
-              "delivery": 2,
-              "ended": false
+              "delivery": 0,
+              "ended": true
             },
             {
               "name": "凌晨3",
               "onlineMin": 0,
-              "orders": null,
+              "orders": 0,
               "maxOrders": 13,
-              "delivery": 0,
+              "delivery": 1,
               "ended": false
             },
             {
@@ -291179,13 +291179,13 @@
             }
           ],
           "onlineStatus": "在线",
-          "dayOnlineMin": 227,
-          "onlineH": 3.8,
-          "orders": 14,
-          "periodOrders": 6,
+          "dayOnlineMin": 232,
+          "onlineH": 3.9,
+          "orders": 15,
+          "periodOrders": 0,
           "orderTarget": 20,
           "sprintTarget": 0,
-          "deliveryOrders": 2
+          "deliveryOrders": 1
         },
         {
           "ydl": "优选",
@@ -292246,16 +292246,16 @@
             },
             {
               "name": "凌晨2",
-              "onlineMin": 115,
-              "orders": 8,
+              "onlineMin": 120,
+              "orders": null,
               "maxOrders": 11,
-              "delivery": 2,
-              "ended": false
+              "delivery": 0,
+              "ended": true
             },
             {
               "name": "凌晨3",
               "onlineMin": 0,
-              "orders": null,
+              "orders": 0,
               "maxOrders": 11,
               "delivery": 0,
               "ended": false
@@ -292278,13 +292278,13 @@
             }
           ],
           "onlineStatus": "在线",
-          "dayOnlineMin": 219,
-          "onlineH": 3.6,
-          "orders": 18,
-          "periodOrders": 8,
+          "dayOnlineMin": 224,
+          "onlineH": 3.7,
+          "orders": 20,
+          "periodOrders": 0,
           "orderTarget": 20,
           "sprintTarget": 0,
-          "deliveryOrders": 2
+          "deliveryOrders": 0
         },
         {
           "ydl": "优选",
@@ -292311,16 +292311,16 @@
             },
             {
               "name": "凌晨2",
-              "onlineMin": 115,
-              "orders": 6,
+              "onlineMin": 120,
+              "orders": null,
               "maxOrders": 11,
               "delivery": 0,
-              "ended": false
+              "ended": true
             },
             {
               "name": "凌晨3",
               "onlineMin": 0,
-              "orders": null,
+              "orders": 0,
               "maxOrders": 11,
               "delivery": 0,
               "ended": false
@@ -292335,10 +292335,10 @@
             }
           ],
           "onlineStatus": "在线",
-          "dayOnlineMin": 235,
-          "onlineH": 3.9,
+          "dayOnlineMin": 240,
+          "onlineH": 4,
           "orders": 15,
-          "periodOrders": 6,
+          "periodOrders": 0,
           "orderTarget": 20,
           "sprintTarget": 0,
           "deliveryOrders": 0
@@ -293192,18 +293192,18 @@
             },
             {
               "name": "凌晨2",
-              "onlineMin": 115,
-              "orders": 9,
+              "onlineMin": 120,
+              "orders": null,
               "maxOrders": 9,
-              "delivery": 2,
-              "ended": false
+              "delivery": 0,
+              "ended": true
             },
             {
               "name": "凌晨3",
               "onlineMin": 0,
-              "orders": null,
+              "orders": 0,
               "maxOrders": 9,
-              "delivery": 0,
+              "delivery": 2,
               "ended": false
             },
             {
@@ -293224,10 +293224,10 @@
             }
           ],
           "onlineStatus": "在线",
-          "dayOnlineMin": 223,
-          "onlineH": 3.7,
+          "dayOnlineMin": 228,
+          "onlineH": 3.8,
           "orders": 17,
-          "periodOrders": 9,
+          "periodOrders": 0,
           "orderTarget": 20,
           "sprintTarget": 0,
           "deliveryOrders": 2
@@ -293258,16 +293258,16 @@
             },
             {
               "name": "凌晨2",
-              "onlineMin": 115,
-              "orders": 7,
+              "onlineMin": 120,
+              "orders": null,
               "maxOrders": 15,
               "delivery": 0,
-              "ended": false
+              "ended": true
             },
             {
               "name": "凌晨3",
               "onlineMin": 0,
-              "orders": null,
+              "orders": 0,
               "maxOrders": 15,
               "delivery": 0,
               "ended": false
@@ -293290,10 +293290,10 @@
             }
           ],
           "onlineStatus": "在线",
-          "dayOnlineMin": 220,
+          "dayOnlineMin": 225,
           "onlineH": 3.7,
           "orders": 16,
-          "periodOrders": 7,
+          "periodOrders": 0,
           "orderTarget": 20,
           "sprintTarget": 0,
           "deliveryOrders": 0
@@ -293324,11 +293324,11 @@
             },
             {
               "name": "凌晨2",
-              "onlineMin": 115,
-              "orders": 5,
+              "onlineMin": 120,
+              "orders": null,
               "maxOrders": 15,
-              "delivery": 1,
-              "ended": false
+              "delivery": 0,
+              "ended": true
             },
             {
               "name": "晚高峰",
@@ -293356,10 +293356,10 @@
             }
           ],
           "onlineStatus": "在线",
-          "dayOnlineMin": 235,
-          "onlineH": 3.9,
+          "dayOnlineMin": 240,
+          "onlineH": 4,
           "orders": 15,
-          "periodOrders": 5,
+          "periodOrders": 0,
           "orderTarget": 20,
           "sprintTarget": 0,
           "deliveryOrders": 1
@@ -293390,16 +293390,16 @@
             },
             {
               "name": "凌晨2",
-              "onlineMin": 115,
-              "orders": 5,
+              "onlineMin": 120,
+              "orders": null,
               "maxOrders": 15,
               "delivery": 0,
-              "ended": false
+              "ended": true
             },
             {
               "name": "凌晨3",
               "onlineMin": 0,
-              "orders": null,
+              "orders": 0,
               "maxOrders": 15,
               "delivery": 0,
               "ended": false
@@ -293422,10 +293422,10 @@
             }
           ],
           "onlineStatus": "在线",
-          "dayOnlineMin": 235,
-          "onlineH": 3.9,
+          "dayOnlineMin": 240,
+          "onlineH": 4,
           "orders": 14,
-          "periodOrders": 5,
+          "periodOrders": 0,
           "orderTarget": 20,
           "sprintTarget": 0,
           "deliveryOrders": 0
@@ -299545,7 +299545,7 @@
           "dayOnlineMin": 122,
           "onlineH": 2,
           "orders": 19,
-          "periodOrders": 3,
+          "periodOrders": 0,
           "orderTarget": 20,
           "sprintTarget": 0,
           "deliveryOrders": 0
@@ -299709,10 +299709,10 @@
             {
               "name": "凌晨2",
               "onlineMin": 91,
-              "orders": 7,
+              "orders": null,
               "maxOrders": 7,
               "delivery": 0,
-              "ended": false
+              "ended": true
             },
             {
               "name": "晚高峰",
@@ -299743,7 +299743,7 @@
           "dayOnlineMin": 211,
           "onlineH": 3.5,
           "orders": 18,
-          "periodOrders": 7,
+          "periodOrders": 0,
           "orderTarget": 20,
           "sprintTarget": 0,
           "deliveryOrders": 0
